@@ -1,0 +1,10 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+jupyter
+scikit-image
+opencv-python
+scipy
+pillow
+tensorflow

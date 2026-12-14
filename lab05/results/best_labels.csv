@@ -1,0 +1,638 @@
+KMeans,Agglomerative,GaussianMixture,DBSCAN,SpectralClustering,AffinityPropagation,species
+35,7,3,0,20,37,ashanti blood
+21,7,3,0,0,0,ashanti blood
+21,7,3,0,0,0,ashanti blood
+21,7,3,0,0,0,ashanti blood
+21,7,3,0,0,0,ashanti blood
+12,2,18,0,14,1,ashanti blood
+21,7,3,0,0,0,ashanti blood
+21,7,3,0,0,0,ashanti blood
+35,7,3,0,20,40,ashanti blood
+21,7,3,0,0,0,ashanti blood
+21,7,3,0,0,0,ashanti blood
+21,7,3,0,0,0,ashanti blood
+21,7,3,0,0,0,ashanti blood
+21,7,3,0,0,0,ashanti blood
+21,7,3,0,0,0,ashanti blood
+21,7,3,0,0,0,ashanti blood
+21,7,3,0,20,37,ashanti blood
+21,7,3,0,0,0,ashanti blood
+21,7,3,0,0,0,ashanti blood
+35,7,3,0,20,0,ashanti blood
+12,2,18,0,14,1,barbados cherry
+12,2,18,0,14,1,barbados cherry
+3,2,18,0,23,43,barbados cherry
+3,2,18,0,23,43,barbados cherry
+12,2,18,0,14,43,barbados cherry
+12,2,18,0,14,1,barbados cherry
+32,2,39,-1,14,1,barbados cherry
+32,29,39,-1,14,1,barbados cherry
+32,29,39,0,14,1,barbados cherry
+12,2,18,0,14,1,barbados cherry
+12,2,18,0,14,43,barbados cherry
+12,2,18,0,14,43,barbados cherry
+12,2,18,0,14,1,barbados cherry
+12,2,18,0,14,1,barbados cherry
+3,2,18,0,14,43,barbados cherry
+12,2,18,0,14,1,barbados cherry
+12,2,18,0,14,1,barbados cherry
+12,2,18,-1,14,1,barbados cherry
+12,29,18,0,14,1,barbados cherry
+12,2,18,0,29,37,barbados cherry
+40,36,34,-1,24,0,beaumier du perou
+40,36,34,-1,24,2,beaumier du perou
+40,36,34,1,24,2,beaumier du perou
+40,36,34,-1,24,2,beaumier du perou
+40,36,34,2,24,2,beaumier du perou
+40,36,34,-1,24,2,beaumier du perou
+40,36,34,2,24,2,beaumier du perou
+40,36,34,-1,24,2,beaumier du perou
+40,36,34,2,24,2,beaumier du perou
+40,36,34,1,24,2,beaumier du perou
+5,14,8,-1,17,12,beaumier du perou
+16,20,31,-1,8,3,beaumier du perou
+16,20,31,-1,8,3,beaumier du perou
+16,20,31,3,8,40,beaumier du perou
+16,20,31,3,8,3,beaumier du perou
+16,20,31,-1,8,3,beaumier du perou
+16,20,31,-1,8,3,beaumier du perou
+16,20,31,4,8,3,beaumier du perou
+16,20,31,3,8,3,beaumier du perou
+16,20,31,4,8,3,beaumier du perou
+17,16,21,0,28,4,betel
+17,18,13,-1,19,4,betel
+8,16,21,0,21,27,betel
+17,18,36,0,19,4,betel
+17,6,36,0,19,29,betel
+17,18,36,0,19,4,betel
+17,18,13,0,28,4,betel
+17,18,13,0,28,4,betel
+3,18,13,0,23,4,betel
+8,16,21,0,28,27,betel
+17,18,13,0,19,4,betel
+8,16,21,0,21,27,betel
+12,2,18,-1,27,17,betel
+17,18,36,0,19,29,betel
+17,18,36,0,19,4,betel
+17,16,21,0,28,29,betel
+8,16,21,0,28,4,betel
+8,16,21,0,28,27,betel
+8,16,21,0,28,27,betel
+8,16,21,0,28,27,betel
+47,28,9,5,18,5,bitter orange
+47,28,9,5,18,5,bitter orange
+47,28,9,5,18,5,bitter orange
+44,12,9,-1,22,13,bitter orange
+47,28,9,-1,18,5,bitter orange
+12,2,9,5,18,5,bitter orange
+47,2,9,5,18,5,bitter orange
+47,28,9,5,18,5,bitter orange
+47,28,9,5,18,5,bitter orange
+12,2,9,-1,14,5,bitter orange
+47,28,9,5,18,5,bitter orange
+44,12,9,6,22,13,bitter orange
+44,12,9,6,22,13,bitter orange
+47,28,9,5,18,27,bitter orange
+47,28,9,5,18,5,bitter orange
+47,28,9,5,18,5,bitter orange
+47,28,9,5,18,5,bitter orange
+47,28,9,5,18,5,bitter orange
+47,28,9,5,18,5,bitter orange
+47,28,9,5,18,5,bitter orange
+1,34,15,7,3,6,caricature plant
+1,34,15,-1,3,6,caricature plant
+1,34,15,7,3,6,caricature plant
+1,34,15,7,3,6,caricature plant
+1,34,15,-1,3,6,caricature plant
+1,34,15,7,3,6,caricature plant
+1,34,15,7,3,6,caricature plant
+1,34,15,7,3,6,caricature plant
+1,34,15,7,3,6,caricature plant
+1,34,15,7,3,6,caricature plant
+1,34,15,7,3,6,caricature plant
+1,34,15,7,3,6,caricature plant
+1,34,15,7,3,6,caricature plant
+1,34,15,7,3,6,caricature plant
+1,34,15,7,3,6,caricature plant
+1,34,15,7,3,6,caricature plant
+1,34,15,7,3,6,caricature plant
+1,34,15,7,3,6,caricature plant
+1,34,15,7,3,6,caricature plant
+1,34,15,7,3,6,caricature plant
+30,8,4,8,23,42,chinese guava
+13,8,0,-1,31,7,chinese guava
+30,8,4,8,23,42,chinese guava
+30,8,4,8,23,27,chinese guava
+30,8,4,8,23,42,chinese guava
+3,8,4,0,23,43,chinese guava
+30,8,4,8,23,42,chinese guava
+30,8,4,8,23,42,chinese guava
+30,8,0,0,31,42,chinese guava
+3,8,4,0,23,43,chinese guava
+3,8,4,0,23,43,chinese guava
+30,8,4,8,23,42,chinese guava
+13,8,0,9,31,7,chinese guava
+13,5,0,10,31,7,chinese guava
+13,5,0,10,31,7,chinese guava
+13,5,0,10,31,7,chinese guava
+13,5,0,10,31,7,chinese guava
+8,8,0,-1,31,27,chinese guava
+13,8,0,9,31,7,chinese guava
+13,5,0,10,31,7,chinese guava
+4,17,7,-1,1,8,chocolate tree
+4,17,7,-1,1,8,chocolate tree
+4,17,7,11,1,8,chocolate tree
+4,17,7,11,1,8,chocolate tree
+4,17,7,11,1,8,chocolate tree
+4,17,7,11,1,8,chocolate tree
+4,17,7,11,1,8,chocolate tree
+4,17,7,11,1,8,chocolate tree
+4,17,7,11,1,8,chocolate tree
+4,17,7,11,1,8,chocolate tree
+4,17,7,11,1,8,chocolate tree
+4,17,7,11,1,8,chocolate tree
+4,17,7,11,1,8,chocolate tree
+4,17,7,-1,1,8,chocolate tree
+4,17,7,-1,1,8,chocolate tree
+4,17,7,-1,1,8,chocolate tree
+4,17,7,11,1,8,chocolate tree
+4,17,7,-1,1,8,chocolate tree
+4,17,7,12,1,8,chocolate tree
+4,17,7,12,1,8,chocolate tree
+19,4,10,-1,9,9,chrysanthemum
+19,4,10,-1,9,9,chrysanthemum
+19,4,10,-1,9,9,chrysanthemum
+45,4,10,-1,9,9,chrysanthemum
+45,4,10,-1,5,9,chrysanthemum
+45,4,10,-1,9,9,chrysanthemum
+19,4,10,-1,9,9,chrysanthemum
+45,4,10,-1,9,9,chrysanthemum
+37,4,10,-1,9,9,chrysanthemum
+2,4,33,-1,9,10,chrysanthemum
+19,4,33,-1,9,9,chrysanthemum
+37,4,10,-1,9,9,chrysanthemum
+19,4,33,-1,9,9,chrysanthemum
+2,4,33,-1,9,10,chrysanthemum
+45,4,10,-1,9,9,chrysanthemum
+2,4,33,13,9,10,chrysanthemum
+19,4,33,-1,9,10,chrysanthemum
+45,4,10,-1,9,9,chrysanthemum
+2,4,33,13,9,10,chrysanthemum
+2,4,33,-1,9,10,chrysanthemum
+32,29,39,-1,14,1,coeur demoiselle
+26,24,20,14,17,11,coeur demoiselle
+26,24,20,14,17,11,coeur demoiselle
+32,29,39,-1,17,39,coeur demoiselle
+26,24,20,14,17,11,coeur demoiselle
+26,24,20,14,17,11,coeur demoiselle
+26,24,20,14,17,11,coeur demoiselle
+26,24,20,14,17,11,coeur demoiselle
+26,24,20,-1,17,11,coeur demoiselle
+26,24,20,14,17,11,coeur demoiselle
+26,24,20,14,17,11,coeur demoiselle
+26,24,20,14,17,11,coeur demoiselle
+26,24,20,14,17,11,coeur demoiselle
+26,24,20,-1,17,11,coeur demoiselle
+24,14,8,-1,17,12,coeur demoiselle
+24,14,8,-1,17,12,coeur demoiselle
+24,24,20,-1,17,11,coeur demoiselle
+24,14,8,-1,17,12,coeur demoiselle
+30,24,20,-1,17,11,coeur demoiselle
+26,24,20,-1,17,11,coeur demoiselle
+15,12,9,0,22,13,coffee
+44,12,9,0,22,13,coffee
+15,12,9,0,22,13,coffee
+15,12,9,0,22,13,coffee
+15,12,9,0,22,13,coffee
+15,12,14,0,25,13,coffee
+15,12,9,0,22,13,coffee
+15,12,9,0,22,13,coffee
+44,12,9,15,22,41,coffee
+44,12,9,15,22,41,coffee
+15,12,9,0,22,13,coffee
+44,12,9,0,22,41,coffee
+44,12,9,0,22,13,coffee
+15,12,9,0,22,13,coffee
+44,12,9,0,22,13,coffee
+15,12,9,0,22,13,coffee
+15,12,9,0,22,13,coffee
+15,12,9,0,22,13,coffee
+44,12,9,0,22,13,coffee
+15,12,9,0,22,13,coffee
+14,9,1,16,11,14,croton
+14,9,1,17,11,15,croton
+14,9,1,16,11,14,croton
+14,9,1,16,11,14,croton
+14,9,1,16,11,14,croton
+14,9,1,-1,11,14,croton
+14,9,1,17,11,15,croton
+14,9,1,17,11,15,croton
+14,9,1,17,11,15,croton
+14,9,1,16,11,14,croton
+14,9,1,17,11,15,croton
+33,9,1,17,26,15,croton
+14,9,1,16,11,14,croton
+14,9,1,16,11,14,croton
+14,9,1,16,11,14,croton
+14,9,1,16,11,14,croton
+14,9,1,16,11,14,croton
+14,9,1,16,11,14,croton
+14,9,1,16,11,14,croton
+14,9,1,16,11,14,croton
+39,26,17,18,13,16,duranta gold
+39,26,17,18,13,16,duranta gold
+39,26,17,18,13,16,duranta gold
+39,26,17,18,13,16,duranta gold
+44,12,17,-1,22,16,duranta gold
+39,26,17,18,13,16,duranta gold
+39,26,17,18,13,16,duranta gold
+39,26,17,18,13,16,duranta gold
+39,26,17,18,13,16,duranta gold
+39,26,17,18,13,16,duranta gold
+39,26,17,18,13,16,duranta gold
+39,26,17,18,13,16,duranta gold
+15,26,17,18,13,16,duranta gold
+15,26,17,18,13,13,duranta gold
+8,26,17,19,13,21,duranta gold
+22,26,17,18,13,16,duranta gold
+39,26,17,18,13,16,duranta gold
+39,26,17,18,13,16,duranta gold
+22,5,17,-1,13,16,duranta gold
+39,26,17,18,13,16,duranta gold
+18,1,35,-1,27,17,eggplant
+18,1,35,-1,27,17,eggplant
+18,1,35,-1,27,17,eggplant
+18,1,35,-1,27,17,eggplant
+18,1,35,-1,27,17,eggplant
+18,1,35,-1,27,17,eggplant
+46,6,35,-1,19,29,eggplant
+18,6,35,-1,27,17,eggplant
+18,1,35,-1,27,17,eggplant
+18,6,35,-1,27,42,eggplant
+18,1,35,-1,27,17,eggplant
+18,1,5,-1,8,18,eggplant
+18,1,5,-1,28,18,eggplant
+18,1,5,20,28,18,eggplant
+18,1,5,20,28,18,eggplant
+18,1,5,20,28,18,eggplant
+18,1,5,20,28,18,eggplant
+18,1,5,-1,0,0,eggplant
+23,23,28,-1,30,5,ficus
+12,2,18,21,14,1,ficus
+36,2,28,-1,30,19,ficus
+23,23,28,-1,30,19,ficus
+36,2,28,-1,30,19,ficus
+36,23,28,-1,30,19,ficus
+36,23,28,-1,30,19,ficus
+36,23,28,-1,30,19,ficus
+36,23,28,-1,30,19,ficus
+23,23,28,-1,30,25,ficus
+41,23,28,-1,30,25,ficus
+23,23,28,-1,30,19,ficus
+23,23,28,-1,30,19,ficus
+0,8,28,-1,30,42,ficus
+23,7,21,22,30,19,ficus
+23,7,21,23,29,37,ficus
+23,7,9,22,3,19,ficus
+23,7,21,23,28,0,ficus
+23,23,21,-1,30,19,ficus
+12,2,18,21,14,1,ficus
+33,3,29,24,26,20,fruitcitere
+33,3,29,24,26,20,fruitcitere
+33,3,29,24,26,20,fruitcitere
+33,3,29,24,26,20,fruitcitere
+33,3,29,-1,26,20,fruitcitere
+33,3,29,24,26,20,fruitcitere
+33,3,29,24,26,20,fruitcitere
+33,3,29,24,26,20,fruitcitere
+33,3,29,24,26,20,fruitcitere
+22,5,30,25,13,21,fruitcitere
+22,5,30,25,13,21,fruitcitere
+22,5,30,25,13,21,fruitcitere
+22,5,30,-1,13,13,fruitcitere
+8,5,30,19,26,21,fruitcitere
+22,5,30,19,26,21,fruitcitere
+33,5,30,19,26,21,fruitcitere
+22,5,30,19,26,21,fruitcitere
+33,5,30,19,26,21,fruitcitere
+8,5,30,19,26,21,fruitcitere
+33,5,30,-1,26,20,fruitcitere
+5,14,8,-1,24,23,geranium
+27,19,24,26,15,22,geranium
+5,19,24,26,15,22,geranium
+27,19,24,-1,15,22,geranium
+27,19,24,27,15,22,geranium
+27,19,24,-1,15,22,geranium
+27,19,24,27,15,22,geranium
+27,19,24,27,15,22,geranium
+27,19,24,26,15,22,geranium
+27,19,24,26,15,22,geranium
+27,19,24,26,15,22,geranium
+27,19,24,-1,15,22,geranium
+5,14,8,-1,24,23,geranium
+5,14,8,-1,24,23,geranium
+5,14,8,-1,24,23,geranium
+27,19,19,-1,15,22,geranium
+5,19,24,-1,15,22,geranium
+5,14,8,-1,24,23,geranium
+27,19,19,-1,15,22,geranium
+5,14,8,-1,24,23,geranium
+6,25,25,0,16,24,guava
+6,25,25,0,16,24,guava
+6,25,25,0,16,24,guava
+6,25,25,0,16,24,guava
+6,25,25,0,16,24,guava
+6,25,25,0,16,24,guava
+6,25,25,0,16,24,guava
+6,25,25,0,16,24,guava
+6,25,25,0,26,24,guava
+6,25,25,0,16,24,guava
+6,25,25,0,16,37,guava
+6,25,25,0,16,24,guava
+6,25,25,0,16,24,guava
+6,25,25,0,16,24,guava
+6,25,25,0,16,24,guava
+6,25,25,0,16,24,guava
+6,25,25,0,16,24,guava
+6,25,25,0,16,24,guava
+6,25,25,0,16,24,guava
+6,25,25,0,16,24,guava
+46,6,16,0,19,29,hibiscus
+46,6,16,0,19,29,hibiscus
+18,6,16,28,27,29,hibiscus
+46,6,16,0,19,29,hibiscus
+17,6,13,0,19,4,hibiscus
+17,6,16,0,19,29,hibiscus
+17,6,16,0,19,29,hibiscus
+46,6,16,0,19,29,hibiscus
+41,6,16,-1,27,26,hibiscus
+46,6,16,0,19,29,hibiscus
+46,6,16,-1,27,29,hibiscus
+46,6,16,0,19,29,hibiscus
+18,1,16,-1,27,0,hibiscus
+46,6,21,0,19,29,hibiscus
+41,35,0,29,31,25,hibiscus
+41,35,16,-1,31,25,hibiscus
+41,35,16,30,31,25,hibiscus
+41,35,16,30,31,25,hibiscus
+13,35,0,-1,31,25,hibiscus
+41,35,16,29,31,25,hibiscus
+28,21,27,31,12,26,jackfruit
+28,21,27,-1,12,26,jackfruit
+28,21,27,31,12,26,jackfruit
+28,21,27,31,12,26,jackfruit
+28,21,27,31,12,26,jackfruit
+0,18,13,0,12,4,jackfruit
+28,21,27,31,12,26,jackfruit
+0,18,13,-1,12,4,jackfruit
+8,18,13,32,28,27,jackfruit
+28,21,27,31,12,26,jackfruit
+8,18,13,32,28,27,jackfruit
+28,21,27,31,12,26,jackfruit
+0,18,13,33,12,4,jackfruit
+0,28,13,-1,12,42,jackfruit
+28,21,27,31,12,26,jackfruit
+28,21,27,-1,12,26,jackfruit
+0,18,13,33,28,4,jackfruit
+28,21,27,31,12,26,jackfruit
+0,18,13,0,12,4,jackfruit
+0,18,13,0,12,42,jackfruit
+8,16,21,0,21,27,ketembilla
+8,16,21,0,21,27,ketembilla
+47,1,21,34,27,0,ketembilla
+8,16,21,0,21,27,ketembilla
+8,16,21,0,21,27,ketembilla
+47,1,21,34,27,17,ketembilla
+8,16,21,0,21,27,ketembilla
+8,16,21,0,21,27,ketembilla
+8,16,21,0,21,27,ketembilla
+8,16,21,0,21,27,ketembilla
+8,16,21,0,21,27,ketembilla
+8,16,21,0,21,27,ketembilla
+8,16,21,0,21,27,ketembilla
+8,16,21,0,21,27,ketembilla
+8,16,21,0,21,27,ketembilla
+47,3,21,0,18,27,ketembilla
+21,16,21,0,28,0,ketembilla
+8,16,21,0,21,27,ketembilla
+8,16,21,0,21,27,ketembilla
+21,1,21,34,27,0,ketembilla
+20,3,29,35,5,28,lychee
+15,3,9,-1,5,13,lychee
+3,3,9,-1,23,43,lychee
+20,3,29,35,5,28,lychee
+20,3,29,35,5,27,lychee
+20,3,29,35,5,28,lychee
+20,3,29,35,5,28,lychee
+20,3,29,36,5,28,lychee
+20,3,29,36,5,28,lychee
+20,3,29,-1,5,28,lychee
+20,3,29,-1,5,27,lychee
+20,3,29,-1,5,28,lychee
+20,3,29,35,5,28,lychee
+20,3,29,35,5,28,lychee
+20,3,29,35,5,28,lychee
+20,3,29,35,5,28,lychee
+20,3,29,35,5,28,lychee
+20,3,29,35,5,28,lychee
+20,3,29,35,5,28,lychee
+20,3,29,35,5,28,lychee
+46,6,36,0,19,29,mulberry leaf
+18,1,36,28,27,0,mulberry leaf
+46,6,36,0,19,29,mulberry leaf
+46,6,36,0,19,29,mulberry leaf
+46,6,36,0,19,29,mulberry leaf
+46,6,36,0,19,29,mulberry leaf
+46,6,36,0,19,29,mulberry leaf
+46,6,36,0,19,29,mulberry leaf
+46,6,36,0,19,29,mulberry leaf
+18,1,16,37,8,29,mulberry leaf
+46,6,36,0,19,29,mulberry leaf
+46,6,16,-1,19,29,mulberry leaf
+46,6,36,0,19,29,mulberry leaf
+46,6,36,0,19,29,mulberry leaf
+18,1,36,28,27,18,mulberry leaf
+46,6,36,0,19,29,mulberry leaf
+46,6,36,0,19,29,mulberry leaf
+18,1,16,37,8,29,mulberry leaf
+18,1,36,28,27,18,mulberry leaf
+42,15,22,-1,6,30,papaya
+38,10,22,-1,9,31,papaya
+37,10,10,-1,9,32,papaya
+42,15,22,-1,6,33,papaya
+9,22,2,38,6,35,papaya
+9,22,26,39,6,35,papaya
+9,22,2,-1,6,35,papaya
+34,33,26,40,6,34,papaya
+9,22,26,-1,6,35,papaya
+9,22,2,41,6,35,papaya
+9,22,26,42,6,35,papaya
+9,22,26,-1,6,35,papaya
+9,22,26,-1,6,35,papaya
+34,33,26,43,6,34,papaya
+9,22,26,42,6,35,papaya
+9,22,2,41,6,35,papaya
+34,33,26,40,6,34,papaya
+34,33,26,43,6,35,papaya
+9,22,2,38,6,35,papaya
+9,22,26,39,6,35,papaya
+43,30,38,0,10,36,pimento
+25,13,38,0,25,41,pimento
+25,13,38,0,25,41,pimento
+43,30,38,0,10,36,pimento
+43,30,38,0,10,36,pimento
+25,13,38,0,25,41,pimento
+43,30,38,0,10,36,pimento
+43,30,38,0,10,36,pimento
+43,30,14,0,10,36,pimento
+25,13,38,0,25,41,pimento
+43,30,38,0,10,36,pimento
+43,13,38,0,10,36,pimento
+25,13,38,0,25,41,pimento
+43,30,38,0,10,36,pimento
+25,13,38,0,25,41,pimento
+43,30,38,0,10,36,pimento
+43,30,38,0,10,27,pimento
+43,30,38,0,10,36,pimento
+43,30,38,0,10,36,pimento
+25,13,38,0,25,41,pimento
+25,13,14,0,29,37,pomme jacquot
+6,7,14,0,29,37,pomme jacquot
+0,8,4,-1,29,42,pomme jacquot
+21,7,14,0,29,37,pomme jacquot
+21,7,14,0,29,0,pomme jacquot
+21,7,14,0,29,37,pomme jacquot
+6,25,25,-1,29,37,pomme jacquot
+25,13,14,0,25,37,pomme jacquot
+25,13,14,0,25,37,pomme jacquot
+21,7,14,0,29,36,pomme jacquot
+21,7,14,0,29,37,pomme jacquot
+36,23,24,-1,30,38,pomme jacquot
+21,7,14,0,29,37,pomme jacquot
+6,13,14,0,29,37,pomme jacquot
+25,13,14,0,29,37,pomme jacquot
+21,7,14,0,29,0,pomme jacquot
+0,7,14,0,29,37,pomme jacquot
+6,25,25,0,29,37,pomme jacquot
+0,21,27,-1,20,40,pomme jacquot
+28,21,27,31,12,26,pomme jacquot
+18,1,37,34,27,0,rose
+35,29,39,-1,14,39,rose
+35,14,37,44,20,39,rose
+35,14,39,44,14,39,rose
+35,14,37,44,20,39,rose
+21,1,3,0,0,0,rose
+21,1,3,0,0,0,rose
+32,29,39,-1,14,39,rose
+12,1,18,0,14,1,rose
+35,31,37,45,20,40,rose
+35,31,37,45,20,40,rose
+35,31,37,45,20,40,rose
+35,31,37,45,20,40,rose
+35,31,37,-1,20,40,rose
+35,31,37,45,20,40,rose
+35,31,37,45,20,40,rose
+35,31,37,45,20,40,rose
+35,31,37,45,20,40,rose
+35,31,37,45,20,40,rose
+35,31,37,45,20,40,rose
+25,13,4,0,25,41,star apple
+25,13,14,0,25,41,star apple
+25,13,14,0,25,41,star apple
+25,13,14,-1,25,37,star apple
+6,13,4,0,25,41,star apple
+25,12,14,0,25,37,star apple
+25,13,14,0,25,41,star apple
+25,13,14,0,25,41,star apple
+25,13,14,0,25,41,star apple
+25,13,14,0,25,41,star apple
+25,13,14,0,25,37,star apple
+25,13,14,0,25,37,star apple
+25,13,14,0,25,37,star apple
+25,13,14,0,25,36,star apple
+36,23,28,-1,21,27,star apple
+43,30,14,0,10,36,star apple
+25,13,14,0,25,41,star apple
+25,13,14,0,25,41,star apple
+25,13,14,0,25,37,star apple
+25,13,4,0,25,41,star apple
+3,3,4,0,5,43,sweet olive
+30,8,4,0,23,42,sweet olive
+3,8,4,0,23,43,sweet olive
+30,8,4,0,23,42,sweet olive
+3,8,4,0,23,42,sweet olive
+3,8,4,0,23,43,sweet olive
+3,8,4,0,23,43,sweet olive
+30,8,4,0,23,42,sweet olive
+3,8,4,0,23,43,sweet olive
+3,8,4,0,23,43,sweet olive
+30,8,4,-1,23,42,sweet olive
+3,8,4,0,23,43,sweet olive
+3,8,4,0,23,43,sweet olive
+3,8,4,0,23,43,sweet olive
+3,8,4,0,23,43,sweet olive
+32,29,39,-1,14,1,sweet olive
+3,8,4,0,23,43,sweet olive
+3,8,4,0,23,43,sweet olive
+3,8,4,0,23,43,sweet olive
+3,8,4,0,23,43,sweet olive
+31,32,23,46,7,44,sweet potato
+31,32,23,-1,7,44,sweet potato
+31,32,23,47,7,44,sweet potato
+10,27,12,-1,7,45,sweet potato
+10,27,12,-1,7,45,sweet potato
+31,32,23,46,7,44,sweet potato
+31,32,23,-1,7,44,sweet potato
+31,32,23,47,7,44,sweet potato
+10,27,12,48,7,45,sweet potato
+10,27,12,48,7,45,sweet potato
+10,27,12,48,7,45,sweet potato
+10,27,12,-1,7,45,sweet potato
+10,32,23,-1,7,45,sweet potato
+10,27,12,48,7,45,sweet potato
+10,27,12,48,7,45,sweet potato
+31,32,23,-1,7,44,sweet potato
+31,32,23,-1,7,44,sweet potato
+31,32,23,47,7,44,sweet potato
+31,32,23,47,7,44,sweet potato
+10,32,12,-1,7,44,sweet potato
+7,11,6,49,2,46,thevetia
+7,11,6,50,2,46,thevetia
+7,11,6,50,2,46,thevetia
+7,11,6,-1,2,46,thevetia
+7,11,6,-1,2,46,thevetia
+7,11,6,50,2,46,thevetia
+7,11,6,50,2,46,thevetia
+7,11,6,49,2,46,thevetia
+7,11,6,49,2,46,thevetia
+7,11,6,50,2,46,thevetia
+7,11,6,50,2,46,thevetia
+7,11,6,49,2,46,thevetia
+7,11,6,51,2,46,thevetia
+7,11,6,50,2,46,thevetia
+7,11,6,50,2,46,thevetia
+7,11,6,51,2,46,thevetia
+7,11,6,50,2,46,thevetia
+7,11,6,-1,2,46,thevetia
+7,11,6,50,2,46,thevetia
+7,11,6,49,2,46,thevetia
+29,0,32,52,4,48,vieux garcon
+29,0,32,-1,4,48,vieux garcon
+29,0,32,-1,4,48,vieux garcon
+29,0,32,-1,4,48,vieux garcon
+29,0,11,53,4,48,vieux garcon
+29,0,32,54,4,48,vieux garcon
+29,0,11,53,4,48,vieux garcon
+11,0,11,-1,4,47,vieux garcon
+29,0,32,54,4,48,vieux garcon
+29,0,11,53,4,48,vieux garcon
+29,0,32,-1,4,48,vieux garcon
+29,0,11,-1,4,48,vieux garcon
+11,0,11,-1,4,48,vieux garcon
+11,0,11,-1,4,48,vieux garcon
+29,0,32,55,4,48,vieux garcon
+29,0,32,55,4,48,vieux garcon
+29,0,32,-1,4,48,vieux garcon
+29,0,11,-1,4,48,vieux garcon
+29,0,32,52,4,48,vieux garcon
+11,0,32,-1,4,48,vieux garcon

@@ -1,0 +1,20 @@
+{
+  "test_accuracy": 0.928,
+  "test_loss": 0.20505844056606293,
+  "epochs_run": 20,
+  "best_epoch": 18,
+  "train_seconds": 229.0651924610138,
+  "params": 271210,
+  "val_accuracy_best": 0.9263333082199097,
+  "train_accuracy_best": 0.9348888993263245,
+  "model_size_kb": 3236.4248046875,
+  "reload_identical": true,
+  "n_train": 54000,
+  "n_val": 6000,
+  "n_test": 10000,
+  "keras": "3.16.0",
+  "backend": "tensorflow",
+  "seed": 22,
+  "batch_size": 128,
+  "optimizer": "Adam(lr=0.001)"
+}

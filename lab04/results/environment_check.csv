@@ -1,0 +1,5 @@
+model,accuracy,accuracy_std,n_train,n_test
+"Perceptron, по умолчанию",0.60000,0.03704,210,104
+"Perceptron, подобранные",0.58365,0.02721,210,104
+"MLPClassifier, по умолчанию",0.69808,0.01980,210,104
+"MLPClassifier, подобранные",0.72115,0.01923,210,104
