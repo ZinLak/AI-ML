@@ -10,6 +10,7 @@
 | [ЛР 4](lab04) | Основы нейронных сетей (Perceptron, MLPClassifier) | 22: Indoor User Movement Prediction from RSS data | `lab04.py`, `data/`, `features.csv`, `results/`, `Отчет_ЛР4.docx` |
 | [ЛР 5](lab05) | Кластеризация (KMeans, Ward, GMM, DBSCAN, Spectral, AffinityPropagation) | 22: Folio (листья 32 видов растений) | `lab05.py`, `leaf_features.py`, `data/images/`, `features.csv`, `results/`, `Отчет_ЛР5.docx` |
 | [ЛР 6](lab06) | Свёрточные сети (Keras) | Fashion-MNIST (выбран самостоятельно: в задании список вариантов отсутствует) | `train.py`, `check.py`, `common.py`, `model/fashion_cnn.keras`, `results/`, `Отчет_ЛР6.docx` |
+| [Курсовая работа](kursovaya) | Система распознавания рукописных цифр: упрощённый аналог LeNet-5 на MNIST (тема №31) | тема 31 | `experiments.py`, `preprocess.py`, `models.py`, `recognize.py`, `app.py`, `tests/`, `results/`, `model/`, `Курсовая_работа_Фокин.docx` |
 
 ## Запуск
 
@@ -22,6 +23,7 @@ python lab03/lab03.py                   # ЛР 3; --no-show — без откр�
 python lab04/lab04.py                   # ЛР 4 (≈2–3 мин); рисунки и таблицы – в lab04/results/
 python lab05/lab05.py                   # ЛР 5 (≈1–2 мин); --rebuild — заново извлечь признаки из изображений
 python lab06/train.py                   # ЛР 6 (нужен tensorflow, лучше с GPU); проверка: python lab06/check.py --test
+python kursovaya/experiments.py         # курсовая (нужен tensorflow); тесты: python -m unittest discover -s kursovaya/tests
 ```
 
 Скрипты ЛР 2 и ЛР 3 сохраняют рисунки и таблицы рядом с собой (ЛР 3 – в `lab03/results/`).
@@ -37,3 +39,4 @@ python lab06/train.py                   # ЛР 6 (нужен tensorflow, луч�
   до 512 пикселей по длинной стороне скриптом `lab05/prepare_folio.py` (исходный архив скачивается с сайта UCI).
   При использовании необходимо ссылаться на: T. Munisami, M. Ramsurn, S. Kishnah, S. Pudaruth, Procedia Computer Science, 58, 740–747, 2015.
 - ЛР 6: Fashion-MNIST загружается автоматически функцией `keras.datasets.fashion_mnist.load_data()` (Xiao, Rasul, Vollgraf, arXiv:1708.07747, лицензия MIT).
+- Курсовая работа: MNIST загружается функцией `keras.datasets.mnist.load_data()` (LeCun, Cortes, Burges, <https://yann.lecun.com/exdb/mnist>).
