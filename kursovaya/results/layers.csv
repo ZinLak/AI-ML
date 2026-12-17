@@ -1,0 +1,13 @@
+слой,тип,выход,параметров
+input_layer_53,InputLayer,"(28, 28, 1)",0
+conv2d_96,Conv2D,"(28, 28, 6)",156
+activation_129,Activation,"(28, 28, 6)",0
+max_pooling2d_66,MaxPooling2D,"(14, 14, 6)",0
+conv2d_97,Conv2D,"(10, 10, 16)",2416
+activation_130,Activation,"(10, 10, 16)",0
+max_pooling2d_67,MaxPooling2D,"(5, 5, 16)",0
+flatten_53,Flatten,"(400,)",0
+dense_111,Dense,"(84,)",33684
+activation_131,Activation,"(84,)",0
+dropout_23,Dropout,"(84,)",0
+dense_112,Dense,"(10,)",850

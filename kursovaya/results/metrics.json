@@ -1,0 +1,29 @@
+{
+  "seed": 22,
+  "params": 37106,
+  "epochs": 10,
+  "best_epoch": 6,
+  "train_s": 24.67125391960144,
+  "s_per_epoch": 2.467125391960144,
+  "val_acc": 0.9871666666666666,
+  "test_acc": 0.9894,
+  "test_loss": 0.03337369114160538,
+  "infer_ms_per_1000": 16.04928970336914,
+  "arch": "lenet_s_relu_max_do",
+  "hyper": "sgd_m0.9_lr5e-2_bs128",
+  "spec": {
+    "arch": "lenet_s",
+    "act": "relu",
+    "pool": "max",
+    "dropout": 0.3,
+    "name": "lenet_s_relu_max_do",
+    "opt": "sgd",
+    "lr": 0.05,
+    "batch": 128
+  },
+  "n_errors": 106,
+  "macro_f1": 0.9893016671063375,
+  "keras": "3.16.0",
+  "backend": "tensorflow",
+  "model_size_kb": 336.810546875
+}

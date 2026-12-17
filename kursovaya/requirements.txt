@@ -1,0 +1,7 @@
+tensorflow>=2.16     # Keras 3
+numpy
+scipy
+pandas
+matplotlib
+pillow
+scikit-learn         # нужен только для проверочного теста без Keras

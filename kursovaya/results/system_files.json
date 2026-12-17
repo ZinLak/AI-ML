@@ -1,0 +1,8 @@
+{
+  "model": "без аугментации",
+  "n_files": 200,
+  "accuracy_files": 0.965,
+  "agreement_with_array": 0.97,
+  "latency_ms_mean": 55.02608951769377,
+  "latency_ms_median": 53.8557767868042
+}
